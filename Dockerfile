@@ -1,4 +1,4 @@
-FROM openresty/openresty:1.31.8.1-alpine-fat
+FROM openresty/openresty:1.31.8.1-bookworm-fat
 
 RUN luarocks install lua-resty-http 0.18.0
 RUN luarocks install lua-resty-session 4.2.0
