@@ -107,7 +107,7 @@ if [ "$IPAX_MODE" = "demoapps" ]; then
 fi
 
 # troubleshooting
-# tail -f /etc/alpine-release
+# tail -f /dev/null
 
 echo "Starting nginx..."
 /usr/local/openresty/bin/openresty -g 'daemon off;'
